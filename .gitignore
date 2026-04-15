@@ -1,0 +1,21 @@
+# FUXA runtime DAQ data (generated at runtime, change every session)
+**/appdata/daq-data_*.db
+**/appdata/daq-map_*.db
+**/appdata/currentTagReadings.db
+**/appdata/alarms.fuxap.db
+**/appdata/apikeys.fuxap.db
+**/appdata/scheduler.db
+
+# FUXA db/ mirror directory (duplicate runtime data)
+**/db/daq-data_*.db
+**/db/daq-map_*.db
+**/db/currentTagReadings.db
+
+# OpenPLC runtime
+**/plc_*/installed.db
+
+# Portal runtime user data
+portal/data/users.json
+
+# Sensor captured traffic
+sensor_l3/data/
